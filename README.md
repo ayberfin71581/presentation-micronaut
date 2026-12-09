@@ -24,7 +24,7 @@ AI tools were used to prepare the slides and speaker notes. The code examples ar
 ## Links
 
 - GitHub repository: https://github.com/ayberfin71581/presentation-micronaut
-- YouTube recording: ADD_YOUTUBE_LINK
+- YouTube recording: https://www.youtube.com/watch?v=A2m19HTnpho&t=1s
 - PowerPoint: [presentation.pptx](presentation.pptx)
 
 ## Learning objectives
